@@ -299,6 +299,11 @@ The diagrams have been created with [tree2svg](https://github.com/schnatterer/tr
 
 ![](src/repo-examples/5.svg)
 
+### Flux D1 Reference Architecture
+
+To be discussed in more detail
+* [controlplaneio-fluxcd/d1-infra](https://github.com/controlplaneio-fluxcd/d1-infra)
+* [PDF](https://github.com/controlplaneio-fluxcd/distribution/blob/v2.6.3/guides/ControlPlane_Flux_D1_Reference_Architecture_Guide.pdf)
 
 ### 📕 Path to GitOps examples
 
@@ -352,7 +357,6 @@ The diagrams have been created with [tree2svg](https://github.com/schnatterer/tr
 ### Others
 
 Here are some other examples that we haven't had a chance to look at in more detail:
-
 * [onedr0p/cluster-template](https://github.com/onedr0p/cluster-template) (example: [onedr0p/home-ops](https://github.com/onedr0p/home-ops)- A famous mono repo that hosts everything to boostrap a plain k8s cluster with many cluster resources using Flux
 * [Lp-Francois/argocd-multi-tenancy](https://github.com/Lp-Francois/argocd-multi-tenancy) 
 
